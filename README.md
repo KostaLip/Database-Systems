@@ -1,5 +1,7 @@
 Parking System Database 
 A comprehensive relational database system for managing parking infrastructure across multiple cities. This project demonstrates advanced SQL Server development including complex schema design, stored procedures, triggers, and user-defined functions.
+
+
 -- Project Overview
 This database system models a complete parking management infrastructure with support for:
 
